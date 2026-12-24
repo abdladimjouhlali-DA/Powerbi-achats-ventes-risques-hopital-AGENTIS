@@ -41,7 +41,7 @@ flowchart LR
 
 ## 🧹 Nettoyage & Fiabilisation des Données (SQL & Power Query)
 Les données brutes présentaient des défauts réalistes traités en amont :
-- **Suppression des doublons** sur les identifiants de commandes et de ventes (`ACH-2025-010`, `ACH-2025-032`, `VNT-2025-001`).
+- **Suppression des doublons** sur les identifiants de commandes et de ventes (`ACH-2024-010`, `ACH-2024-032`, `VNT-2024-001`).
 - **Normalisation des formats de dates mixtes** (`YYYY-MM-DD` et `DD/MM/YYYY`) et gestion des dates de livraison manquantes.
 - **Standardisation textuelle** des noms de fournisseurs (suppression des espaces superflus et harmonisation de la casse).
 - **Traitement des valeurs nulles** sur les identifiants clients (`INCONNU`) pour éviter les pertes de lignes lors des jointures.
