@@ -1,4 +1,4 @@
-# Textes prêts à copier-coller pour votre Portfolio, CV & LinkedIn
+#  Portfolio, CV & LinkedIn
 
 ---
 
@@ -32,7 +32,7 @@ J’ai conçu un projet complet de bout en bout pour transformer des données br
 
 ---
 
-## 2. Lignes pour votre CV (Expérience / Projets)
+## 2. Lignes pour mon CV (Expérience / Projets)
 
 **Projet Data & BI — Analyse Achats, Ventes & Gestion des Risques (Équipements Hospitaliers)**
 * Audit et nettoyage de jeux de données hétérogènes sous **SQL** et **Power Query** (dédoublonnage, normalisation, gestion des valeurs manquantes).
